@@ -8,6 +8,6 @@
   <font size="3">by Skid Solutions</font>
 </p>
 <p align="center">
-  <a href="https://discord.gg/AEwatvnvSf">https://discord.gg/AEwatvnvSf</a>
+  <a href="https://discord.gg/skid-solutions/">https://discord.gg/skid-solutions/</a>
 </p>
 
